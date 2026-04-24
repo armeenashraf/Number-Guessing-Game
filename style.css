@@ -1,0 +1,32 @@
+#restart{
+    display: none;
+}
+
+body{
+    background-image: url(./bg.jpg);
+    background-repeat: no-repeat;
+    display: flex;
+  position: relative;
+top: 180px;
+    justify-content: center;
+  
+}
+.container{
+    background-color: papayawhip;
+    padding: 40px 60px;
+    text-align: center;
+    border-radius: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+input{
+  padding: 5px 8px;
+  border-radius: 10px;
+  border: 1px groove rgb(177, 173, 173);
+}
+button{
+    padding: 5px 15px;
+  border-radius: 10px;
+  border: 2px ridge rgb(154, 154, 240);
+  background-color: white;
+}
+
